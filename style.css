@@ -1,0 +1,8 @@
+:root{color-scheme:light dark}
+body{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Hiragino Sans",sans-serif;max-width:720px;margin:0 auto;padding:32px 20px 64px;line-height:1.7;color:#1c1c1e;background:#fff}
+h1{font-size:28px;margin:0 0 8px}h2{font-size:19px;margin:32px 0 8px}
+p,li{font-size:16px}a{color:#e0392b}
+.badge{display:inline-block;background:#111;color:#ff3b2f;font-weight:800;letter-spacing:2px;padding:6px 12px;border-radius:8px;margin-bottom:16px}
+table{border-collapse:collapse;width:100%;margin:8px 0}th,td{border:1px solid #d0d0d5;padding:8px 10px;text-align:left;font-size:15px;vertical-align:top}
+footer{margin-top:40px;font-size:14px;color:#777}
+@media(prefers-color-scheme:dark){body{background:#101014;color:#f2f2f7}th,td{border-color:#3a3a40}}
